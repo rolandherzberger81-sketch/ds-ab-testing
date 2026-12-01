@@ -1,0 +1,23 @@
+[project]
+name = "ds-ab-testing"
+version = "0.1.0"
+requires-python = ">=3.13.17"
+dependencies = [
+    "ipython>=9.0.0",
+    "matplotlib>=3.9.2",
+    "numpy>=2.1.0",
+    "pandas>=2.2.3",
+    "scipy>=1.14.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.14.6",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]
+
+[tool.uv]
+required-version = ">=0.13.5"
+# Apply certificate fixes without adding unused runtime packages.
+constraint-dependencies = ["certifi>=2026.10.19", "pip>=26.2.2"]
